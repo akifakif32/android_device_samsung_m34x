@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+require firmware.SM-E346B=E346BXXS8DYH1
+require firmware.SM-M346B=M346BXXS8DYH1
+require firmware.SM-M346B1=M346B1DXS8DYH1
+require firmware.SM-M346B2=M346B2XUS8DYH1

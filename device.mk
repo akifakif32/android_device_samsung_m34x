@@ -38,6 +38,9 @@ PRODUCT_PACKAGES += \
     init.m34x.rc \
     init.m34x.unify.rc
 
+# Installer
+TARGET_ANDROID_INFO_EXTRA_FILE := device/samsung/m34x/configs/installer/android-info-extra.txt
+
 # Nfc
 PRODUCT_PACKAGES += android.hardware.nfc-service.st
 
