@@ -6189,13 +6189,14 @@
     <!-- Input mixer settings -->
     <!-- Capture paths -->
     <path name="gain-media-mic">
-        <ctl name="IN2 Boost Volume" value="16" />
-        <ctl name="STO1 ADC Capture Volume" value="47 47" />
+        <ctl name="IN2 Boost Volume" value="47" />
+        <ctl name="IN3 Boost Volume" value="47" />
+        <ctl name="STO1 ADC Capture Volume" value="68 68" />
     </path>
 
     <path name="gain-media-2nd-mic">
-        <ctl name="IN3 Boost Volume" value="16" />
-        <ctl name="STO1 ADC Capture Volume" value="47 47" />
+        <ctl name="IN3 Boost Volume" value="47" />
+        <ctl name="STO1 ADC Capture Volume" value="68 68" />
     </path>
 
     <path name="gain-media-3rd-mic">
@@ -6351,7 +6352,8 @@
 
     <!-- Recognition Input paths -->
     <path name="gain-recognition-mic">
-        <ctl name="IN2 Boost Volume" value="72" />
+        <ctl name="IN2 Boost Volume" value="47" />
+        <ctl name="IN3 Boost Volume" value="47" />
         <ctl name="STO1 ADC Capture Volume" value="68 68" />
     </path>
 
